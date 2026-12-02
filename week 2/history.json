@@ -1,0 +1,42 @@
+[
+    {
+        "timestamp": "2026-12-02 11:06:47",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "Free space: 75.68%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "Folder size: 0.01 MB"
+            },
+            {
+                "name": "Large File",
+                "status": "OK",
+                "detail": "Large files found: 0"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-12-02 11:39:33",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "Free space: 75.60%"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "Folder size: 0.02 MB"
+            },
+            {
+                "name": "Large File",
+                "status": "OK",
+                "detail": "Large files found: 0"
+            }
+        ]
+    }
+]
