@@ -19,7 +19,7 @@ PySentinel is a Python-based system monitoring tool designed to monitor disk spa
 
 🛠️ Technologies Used
 
-- Python 3
+- Python 3.13
 - Object-Oriented Programming (OOP)
 - JSON
 - OS and Shutil modules
