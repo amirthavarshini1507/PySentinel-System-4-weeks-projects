@@ -1,0 +1,13 @@
+time,url,status_code,response_ms,status,detail
+2026-12-06 18:55:53,https://www.google.com,200,1600.84,OK,Website is working successfully
+2026-12-06 18:55:54,https://www.github.com,200,1916.59,OK,Website is working successfully
+2026-12-06 18:55:55,https://www.python.org,200,582.63,OK,Website is working successfully
+2026-12-06 18:55:56,https://www.wikipedia.org,403,699.4,FAIL,HTTP Error: 403
+2026-12-06 18:55:57,https://www.youtube.com,200,1022.55,OK,Website is working successfully
+2026-12-06 18:55:57,https://this-website-does-not-exist-12345.com,,168.14,FAIL,Unable to connect to website
+2026-12-06 19:14:07,https://www.google.com,200,1716.02,OK,Website is working successfully
+2026-12-06 19:14:10,https://www.github.com,200,2103.7,WARN,Website is working but response is slow
+2026-12-06 19:14:11,https://www.python.org,200,1118.61,OK,Website is working successfully
+2026-12-06 19:14:12,https://www.wikipedia.org,403,904.33,FAIL,HTTP Error: 403
+2026-12-06 19:14:13,https://www.youtube.com,200,1649.88,OK,Website is working successfully
+2026-12-06 19:14:13,https://this-website-does-not-exist-12345.com,,64.07,FAIL,Unable to connect to website
