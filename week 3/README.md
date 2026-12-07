@@ -1,83 +1,104 @@
-🚀 PySentinel – Website Intelligence & System Monitoring
+# 🚀 PySentinel – Automated Web Intelligence & System Monitor
 
-🌐 Smart Website Uptime Monitoring | Python | Automation | Performance Tracking
 
-<p align="center">
-  **Turning website health data into meaningful insights.**
-</p>---
+## 📌 About the Project
 
-💎 Project Overview
+**PySentinel** is a Python-based automated website monitoring tool that checks website availability, measures response time, identifies failures, and generates uptime reports.
 
-PySentinel is an intelligent Python-based monitoring project designed to track system health and website availability.
+It helps users monitor multiple websites and understand their performance through CSV-based reports.
 
-In Week 3, the project expands its capabilities with website uptime monitoring, HTTP response analysis, network error detection and automated performance reporting.
+## ✨ Features
 
-✨ Key Features
+- 🌐 Monitor multiple websites automatically.
+- ⚡ Measure website response time.
+- ✅ Identify successful website responses.
+- ⚠️ Detect slow websites.
+- ❌ Detect failed websites and connection errors.
+- 📊 Generate uptime percentage reports.
+- 📁 Store monitoring results in `uptime.csv`.
+- 🧾 Calculate average response time.
 
-- 🌍 Website Monitoring – Checks whether websites are reachable.
-- ⚡ Response Time Analysis – Measures website response speed.
-- 📡 HTTP Status Tracking – Identifies successful and unsuccessful responses.
-- 🚨 Smart Error Handling – Handles timeouts and connection failures.
-- 📊 CSV Data Logging – Stores website monitoring results.
-- 📈 Uptime Analytics – Calculates website uptime percentages.
-- 🛡️ Reliable Monitoring – Continues running even when network requests fail.
+## 🛠️ Technologies Used
 
-🛠️ Technology Stack
+- Python
+- Requests Library
+- CSV Module
+- JSON
+- VS Code
 
-Technology| Purpose
-Python 🐍| Core programming
-Requests| Website monitoring
-CSV| Data storage
-JSON| Configuration
-Git & GitHub| Version control
+## 📂 Project Structure
 
-⚙️ Project Workflow
-
-1. Load website URLs from configuration.
-2. Send HTTP GET requests.
-3. Measure response time.
-4. Analyze HTTP status codes.
-5. Handle network exceptions.
-6. Store monitoring results in CSV.
-7. Generate website uptime reports.
-
-📁 Project Structure
-
-PySentinel/
+```text
+PySentinel_Week3/
 │
-├── Week 1/
-├── Week 2/
-│
-└── Week 3/
-    ├── README.md
-    ├── website_check.py
-    ├── config.json
-    ├── requirements.txt
-    ├── uptime.csv
-    └── main.py
+├── config.json
+├── website_check.py
+├── main.py
+├── uptime.csv
+├── requirements.txt
+└── README.md
+```
 
-Project structure will be updated as development progresses.
+## ⚙️ Installation
 
-🎯 Learning Outcomes
+**Step 1: Clone the repository**
 
-- Practical Python development
-- HTTP request handling
-- Exception management
-- Website performance analysis
-- CSV file operations
-- Real-world monitoring concepts
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-👩‍💻 Internship Details
+**Step 2: Open the project folder**
 
-Program: Remote Python Internship
-Organization: SkillMe
-Project: PySentinel
-Milestone: Week 3 – Website Uptime Monitoring
+```bash
+cd PySentinel_Week3
+```
+
+**Step 3: Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+## ▶️ How to Run
+
+```bash
+python main.py
+```
+
+Choose an option from the menu:
+
+1. Monitor Websites
+2. Generate Report
+3. Exit
+
+## 📊 Output
+
+The application displays:
+
+- Website URL
+- HTTP Status Code
+- Response Time
+- Website Status
+- Error Details
+
+Monitoring results are automatically stored in `uptime.csv`.
+
+## 🎯 Learning Outcomes
+
+- Understanding Python classes and objects.
+- Working with HTTP requests.
+- Handling exceptions.
+- Reading JSON configuration files.
+- Writing data into CSV files.
+- Generating website uptime reports.
+
+## 👩‍💻 Project
+
+**Project Name:** PySentinel
+**Week:** 3
+**Category:** Python Automation & Web Monitoring
 
 ---
 
-🚀 Building. Testing. Improving.
+⭐ If you find this project interesting, feel free to explore the repository!
 
-Learning Python by creating practical monitoring solutions.
-
-⭐ Thank you for visiting my project!
