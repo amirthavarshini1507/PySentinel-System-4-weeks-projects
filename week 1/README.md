@@ -6,7 +6,7 @@ Python-based system health and storage monitoring project | SkillMe Week 1 Inter
 
 
 
-This project was developed as part of my Week 4 Remote Python Internship at SkillMe.
+This project was developed as part of my Week 1 Remote Python Internship at SkillMe.
 
 ---
 
