@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {
+      "name": "Google",
+      "url": "https://www.google.com"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "name": "Python",
+      "url": "https://www.python.org"
+    }
+  ],
+  "timeout": 10,
+  "alert_threshold": 2,
+  "check_interval": 60
+}
