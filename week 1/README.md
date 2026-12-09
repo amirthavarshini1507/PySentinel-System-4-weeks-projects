@@ -3,7 +3,17 @@ Python-based system health and storage monitoring project | SkillMe Week 1 Inter
 
 
 🚀 PySentinel – Smart Storage Monitor
+Monitor
 
+💻 Python-Based System Health Monitoring Project
+
+Welcome to PySentinel! 👋
+
+PySentinel is a simple and useful Python application that monitors computer storage and analyses folder information. It generates a system health report and automatically saves the results in a log file.
+
+This project was developed as part of my Week 1 Remote Python Internship at SkillMe.
+
+🎯
 
 
 This project was developed as part of my Week 1 Remote Python Internship at SkillMe.
